@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Interview Simulator</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <h1>AI Interview Simulator</h1>
+        <div class="controls">
+          <select id="modeSelect">
+            <option value="cycle">Cycle Categories (∞)</option>
+            <option value="single">Single Category</option>
+          </select>
+          <select id="categorySelect" style="display:none">
+            <option value="technical">Technical</option>
+            <option value="hr">HR</option>
+            <option value="aptitude">Aptitude</option>
+            <option value="coding">Coding</option>
+          </select>
+          <button id="startBtn">Start Interview</button>
+          <button id="restartBtn">Restart</button>
+          <button id="themeToggle">Dark</button>
+        </div>
+      </header>
+
+      <main>
+        <aside class="left">
+          <div class="avatar" id="avatar">🤖</div>
+          <div class="status">
+            <div>Questions: <span id="round">0</span></div>
+            <div>Score: <span id="score">0</span></div>
+            <div>Category: <span id="category-label" style="font-weight:bold;color:#60a5fa">-</span></div>
+          </div>
+          <div class="progress">
+            <div class="bar"><div id="progressFill" style="width:0%"></div></div>
+          </div>
+        </aside>
+
+        <section class="chat" id="chat">
+          <div class="messages" id="messages"></div>
+          <div class="composer">
+            <div class="timer">Time left: <span id="timer">0</span>s</div>
+            <textarea id="answerInput" placeholder="Type your answer..." rows="3"></textarea>
+            <button id="submitBtn">Submit</button>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div id="feedbackArea"></div>
+      </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+  </body>
+</html>

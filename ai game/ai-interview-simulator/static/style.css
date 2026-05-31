@@ -1,0 +1,28 @@
+:root{
+  --bg:#f5f7fa; --card:#fff; --muted:#6b7280; --accent:#2563eb; --text:#0f172a;
+}
+body.dark{ --bg:#0b1220; --card:#071024; --muted:#9aa6bf; --accent:#60a5fa; --text:#e6eef9 }
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Arial;background:var(--bg);color:var(--text);margin:0}
+.app{max-width:1100px;margin:24px auto;background:transparent}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 16px}
+.controls select,.controls button{margin-left:8px;padding:8px;border-radius:6px;border:1px solid #ddd}
+main{display:flex;gap:16px;padding:12px}
+.left{width:260px}
+.avatar{font-size:72px;background:var(--card);padding:20px;border-radius:12px;text-align:center}
+.status{margin-top:12px;background:var(--card);padding:12px;border-radius:8px}
+.progress .bar{height:10px;background:#e6eef9;border-radius:6px;overflow:hidden}
+.progress #progressFill{height:100%;background:linear-gradient(90deg,var(--accent),#9333ea);width:0%}
+.chat{flex:1;display:flex;flex-direction:column}
+.messages{flex:1;background:var(--card);padding:16px;border-radius:12px;overflow:auto;min-height:360px}
+.msg{margin-bottom:12px}
+.msg.ai{text-align:left}
+.msg.user{text-align:right}
+.code-block{margin-top:8px;padding:12px;border-radius:10px;background:rgba(15,23,42,0.08);font-family:Consolas,Menlo,Monaco,monospace;white-space:pre;overflow-x:auto}
+.composer{display:flex;gap:8px;align-items:center;margin-top:12px}
+.composer textarea{flex:1;padding:10px;border-radius:8px;border:1px solid #ddd}
+.composer button{padding:10px 16px;border-radius:8px;background:var(--accent);color:white;border:none}
+.footer{padding:12px}
+#feedbackArea{background:var(--card);padding:12px;border-radius:8px}
+
+@media(max-width:800px){main{flex-direction:column}.left{width:100%}}
